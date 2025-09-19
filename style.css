@@ -1,0 +1,123 @@
+:root {
+  --color-white: #fff;
+  --color-grey: #c4c4c4;
+}
+
+/* CSS Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  display: inline-block;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* End CSS Reset */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #e6e8f7;
+  opacity: 0.8;
+  background-image: radial-gradient(circle at center center, #4551f7, #e6e8f7),
+    repeating-radial-gradient(
+      circle at center center,
+      #4551f7,
+      #4551f7,
+      15px,
+      transparent 30px,
+      transparent 15px
+    );
+  background-blend-mode: multiply;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  min-width: 35rem;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 0 0.5rem rgba(0, 0, 0.2);
+}
+.top {
+  height: 10rem;
+  background-color: #e6e8f7;
+  opacity: 0.8;
+  background-image: repeating-radial-gradient(
+      circle at 0 0,
+      transparent 0,
+      #e6e8f7 15px
+    ),
+    repeating-linear-gradient(#4551f755, #4551f7);
+}
+.profession {
+  font-size: 1.6rem;
+}
+.title {
+  font-size: 2.2rem;
+}
+.pic {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 50%;
+  border: 0.4rem solid #fff;
+}
+.middle {
+  margin: 0 auto;
+  text-align: center;
+  margin-top: -6rem;
+  z-index: 1;
+}
+.icon {
+  width: 2rem;
+  height: 2rem;
+}
+.username {
+  font-size: 1.2rem;
+}
+.bottom {
+  display: flex;
+  margin-top: 3rem;
+}
+.colum {
+  flex: 1;
+  border-top: 0.1rem solid grey;
+  padding: 1.8rem 1.5rem;
+  text-align: center;
+}
+.colum:nth-child(2) {
+  border-right: 0.1rem solid grey;
+  border-left: 0.1rem solid grey;
+}
